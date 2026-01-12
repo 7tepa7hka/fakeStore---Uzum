@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  font-family: system-ui, sans-serif;
+  padding: 40px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.conr1 {
+  background: #fff;
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  height: 400px;
+
+  animation: cardIn 0.6s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.conr1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+.conr1__img1 {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.conr1:hover .conr1__img1 {
+  transform: scale(1.08);
+}
+
+.conr1__price1 {
+  color: #6a00ff;
+  font-size: 22px;
+}
+
+.conr1__description {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.conr1__rating {
+  font-size: 13px;
+  color: #888;
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
